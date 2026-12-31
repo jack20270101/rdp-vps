@@ -1,0 +1,15 @@
+# rdp-vps
+
+永久免费 Windows 服务器，自带科学上网！8G内存，2核CPU，200G硬盘
+## 使用步骤：
+- 1、使用tailscale组网
+RDP：https://tailscale.com/
+- 2、在本项目设置里设置Actions secrets and variables key
+   * 密匙名：TALESCALE_AUTH_KEY
+   * 在https://login.tailscale.com/admin/settings/keys 获取key填入对应的值框里
+- 3、运行 action 下的 RDP 工作流 ,等待运行结果，会输出 IP，用户名，密码
+- 4、先登录 tailscale
+- 5、使用 mstac 连接。
+
+## 教程
+- https://www.youtube.com/watch?v=_fSjxFf33zY
